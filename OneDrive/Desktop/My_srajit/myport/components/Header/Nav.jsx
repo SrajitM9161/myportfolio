@@ -1,39 +1,35 @@
 "use client"
 import Link from "next/link"
-import { usePathname } from "next/navigation"
 
 const Links=[
   {
     name: "home",
-    path: "/"
+    path: "/#home"
   },
   {
     name: "about",
-    path: "/about"
+    path: "/#about"
   },
   {
     name: "experience",
-    path: "/experience"
+    path: "/#experience"
   },
   {
     name: "projects",
-    path: "/projects"
+    path: "/#projects"
   },
   {
-    name: "resume",
-    path: "/resume"
+    name: "skills",
+    path: "/#skills"
   }
 ]
 
 const Nav = () => {
-    const pathname=usePathname();
   return (
     <div className="flex gap-8">
       {Links.map((link, index) => {
         return (
-          <Link href={link.path} key={index} className={`${link.path===pathname &&
-            "text-accent border-b-2 border-accent" 
-          } capitalize font-medium hover:text-accent transition-all` }>
+          <Link href={link.path} key={index} className="capitalize font-medium hover:text-accent transition-all">
             {link.name}
           </Link>
         )

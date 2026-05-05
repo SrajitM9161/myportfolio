@@ -1,35 +1,32 @@
 "use client";
 
 import { Sheet,SheetContent,SheetTrigger } from "../ui/sheet";
-import { usePathname } from "next/navigation";
 import Link from "next/link";
 import{CiMenuFries} from "react-icons/ci"
 
 const Links=[
     {
       name: "home",
-      path: "/"
+      path: "/#home"
     },
     {
       name: "about",
-      path: "/about"
+      path: "/#about"
     },
     {
       name: "experience",
-      path: "/experience"
+      path: "/#experience"
     },
     {
       name: "projects",
-      path: "/projects"
+      path: "/#projects"
     },
     {
-      name: "resume",
-      path: "/resume"
+      name: "skills",
+      path: "/#skills"
     }
   ]
 const Mobilenav = () => {
-    const pathname = usePathname();
-
   return (
     <Sheet>
       <SheetTrigger className="flex justify-center items-center">
@@ -47,8 +44,7 @@ const Mobilenav = () => {
             {
                 Links.map((link,index)=>{
                  return(
-                 <Link href={link.path} key={index} className= {`${ link.path===pathname && "text-accent border-b-2 border-accent "}text-xl capitalize 
-                  hover: text-accent transition-all`}>
+                 <Link href={link.path} key={index} className="text-xl capitalize hover:text-accent transition-all">
                     {link.name}
                  </Link>
                  );
