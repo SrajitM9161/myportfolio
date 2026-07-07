@@ -31,7 +31,7 @@ export default function Home() {
     },
     {
       role: "Founding Engineer",
-      company: "Utrust",
+      company: "Utrust.",
       period: "Present",
       points: [
         "Built a fintech platform to manage investor and user funds with unit-based accounting and controls.",
